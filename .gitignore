@@ -1,0 +1,7 @@
+*.class
+*.csv
+*.log
+*.lock
+.DS_Store
+target/
+build/
